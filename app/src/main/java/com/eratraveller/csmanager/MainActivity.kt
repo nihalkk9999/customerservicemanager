@@ -32,7 +32,7 @@ class MainActivity : Activity() {
     // "Who has access: Anyone" so the app loads straight to your
     // own login screen without a Google account prompt.
     // ============================================================
-    private val appUrl = "https://script.google.com/macros/s/AKfycbwmrr3PJcII2JA839EYGJCnbwuknjmqyzgnePjxGxBggCxhlV2LKRyWEayfK2kEH9V5/exec"
+    private val appUrl = "https://script.google.com/macros/s/AKfycbzOFIDwc92Z6jYRnNnFPmWKkFU_msx37MPkM8hyq-Fg78mpeXew04EPBTffvHw6VuAfVw/exec"
 
     // Domains the app is allowed to navigate within the WebView itself.
     // Anything else (maps links, tel:, mailto:, external sites) opens
